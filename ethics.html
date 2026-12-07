@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Ethics &amp; Challenges | AI Research Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </span>
+        <span>AI Research Hub</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="development.html">Development</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="industry-economy.html">Industry &amp; Economy</a></li>
+        <li><a href="ethics.html" class="active">Ethics</a></li>
+        <li><a href="laws-regulations.html">Laws &amp; Regulations</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Chapter 5 &bull; Ethics &amp; Society</span>
+          <h1><span>AI Ethics</span> and Challenges</h1>
+          <p class="lead">
+            Powerful technology brings serious ethical questions. If AI systems help decide who gets a loan, a job interview, or medical care, society must ensure those systems are fair, private, transparent, and accountable.
+          </p>
+        </div>
+        <div class="hero-visual">
+          <img src="images/ai-ethics-law.jpg" alt="Glowing digital scales of justice and shield representing AI ethics and governance">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Four Core Ethical Pillars</h2>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>1. Algorithmic Bias &amp; Fairness</h3>
+            <p>
+              AI models learn from historical data. If past data contains human prejudices or underrepresents certain communities, the AI can repeat or amplify discrimination in hiring, grading, or healthcare.
+            </p>
+          </div>
+          <div class="card">
+            <h3>2. Privacy &amp; Data Protection</h3>
+            <p>
+              Training large AI systems requires massive amounts of text, images, and behavioral data. Without strong safeguards, personal information can be collected without clear consent or exposed through security flaws.
+            </p>
+          </div>
+          <div class="card">
+            <h3>3. Transparency &amp; Explainability</h3>
+            <p>
+              Deep neural networks often act like a <strong>"black box"</strong>—even their creators may struggle to explain exactly why a model gave a specific output. Explainability is vital when AI affects human rights or safety.
+            </p>
+          </div>
+          <div class="card">
+            <h3>4. Responsibility &amp; Human Oversight</h3>
+            <p>
+              When an AI system makes a harmful mistake, who is accountable? UNESCO's 2021 AI Ethics Recommendation emphasizes that AI must never displace ultimate human responsibility and determination.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive: Ethical Dilemma Explorer</h2>
+          <p>Select a real-world scenario to see which ethical principles are at stake.</p>
+        </div>
+        <div data-tab-group="ethics-scenarios">
+          <div class="tab-bar">
+            <button type="button" class="tab-btn active" data-target="eth-1">Scenario 1: AI Hiring Filter</button>
+            <button type="button" class="tab-btn" data-target="eth-2">Scenario 2: School Facial Recognition</button>
+            <button type="button" class="tab-btn" data-target="eth-3">Scenario 3: AI Medical Triage</button>
+          </div>
+
+          <div class="tab-panel active" id="eth-1">
+            <h3>AI Screening Job Applications</h3>
+            <p style="margin-bottom: 0.75rem;">
+              A company trains an AI tool on 10 years of past hiring records to rank new applicants automatically.
+            </p>
+            <ul class="clean-list">
+              <li><strong>Ethical Risk:</strong> If historical hiring favored one gender or background, the AI learns to penalize qualified candidates from underrepresented groups (Bias).</li>
+              <li><strong>Required Safeguard:</strong> Regular fairness audits, diverse training data, and human review of rejections.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" id="eth-2">
+            <h3>Automated Emotion or Identity Tracking in Schools</h3>
+            <p style="margin-bottom: 0.75rem;">
+              A school considers installing cameras with AI software to track student attendance and facial expressions during exams.
+            </p>
+            <ul class="clean-list">
+              <li><strong>Ethical Risk:</strong> Constant biometric monitoring threatens student privacy and can misread facial expressions across different cultures or disabilities.</li>
+              <li><strong>Legal Note:</strong> Emotion recognition in workplaces and educational institutions is explicitly prohibited under the EU AI Act.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" id="eth-3">
+            <h3>AI Prioritizing Emergency Room Patients</h3>
+            <p style="margin-bottom: 0.75rem;">
+              A hospital uses an AI score to decide which patients should see a doctor first, but the software does not explain how it calculated the score.
+            </p>
+            <ul class="clean-list">
+              <li><strong>Ethical Risk:</strong> Lack of explainability prevents doctors from catching errors, and unclear accountability creates legal confusion if a patient is harmed.</li>
+              <li><strong>Required Safeguard:</strong> Transparent reasoning, clinical validation, and final decision-making kept with licensed doctors.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="references-box">
+          <h3>References</h3>
+          <ol>
+            <li>UNESCO. <a href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics" target="_blank" rel="noopener noreferrer">Recommendation on the Ethics of Artificial Intelligence</a> (2021).</li>
+            <li>National Institute of Standards and Technology (NIST). <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">AI Risk Management Framework (AI RMF 1.0)</a> (2023).</li>
+            <li>European Commission. <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener noreferrer">AI Act | Shaping Europe's digital future</a> (2025).</li>
+          </ol>
+        </div>
+
+        <nav class="page-nav" aria-label="Page navigation">
+          <a href="industry-economy.html" class="btn btn-outline">&larr; Previous: Industry &amp; Economy</a>
+          <a href="laws-regulations.html" class="btn btn-primary">Next: Laws &amp; Regulations &rarr;</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>High School Research Project &mdash; Artificial Intelligence</span>
+      <span>Built with HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

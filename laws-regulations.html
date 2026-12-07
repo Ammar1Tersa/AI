@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Laws &amp; Regulations | AI Research Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </span>
+        <span>AI Research Hub</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="development.html">Development</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="industry-economy.html">Industry &amp; Economy</a></li>
+        <li><a href="ethics.html">Ethics</a></li>
+        <li><a href="laws-regulations.html" class="active">Laws &amp; Regulations</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge">Chapter 6 &bull; Governance &amp; Policy</span>
+        <h1>AI <span>Laws and Regulations</span></h1>
+        <p class="lead">
+          As AI grows more powerful, international organizations and governments are creating principles and binding laws to protect citizens while still encouraging innovation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>International Principles &amp; Frameworks</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>OECD AI Principles (2019)</h3>
+            <p>
+              Adopted in May 2019 as the first intergovernmental standard on AI, the OECD Principles—supported by 47 adhering countries—promote trustworthy AI that respects human rights, transparency, safety, and accountability.
+            </p>
+          </div>
+          <div class="card">
+            <h3>UNESCO Recommendation (2021)</h3>
+            <p>
+              Adopted by all 194 UNESCO member states in 2021, this is the first global standard on AI ethics. It sets 10 core principles, including proportionality, privacy, sustainability, and human oversight.
+            </p>
+          </div>
+          <div class="card">
+            <h3>NIST AI RMF 1.0 (2023)</h3>
+            <p>
+              Published by the U.S. National Institute of Standards and Technology, this voluntary framework helps organizations manage AI risks through four practical functions: <strong>Govern, Map, Measure, and Manage</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>The EU AI Act: Risk-Based Law Explorer</h2>
+          <p>
+            The European Union's Artificial Intelligence Act is the world's first comprehensive binding AI law. Click each risk tier below to see how it regulates different AI uses.
+          </p>
+        </div>
+
+        <div class="risk-grid">
+          <div class="risk-levels">
+            <button type="button" class="risk-btn active" data-risk="unacceptable">
+              <span>1. Unacceptable Risk</span>
+              <span class="risk-tag unacceptable">Banned</span>
+            </button>
+            <button type="button" class="risk-btn" data-risk="high">
+              <span>2. High Risk</span>
+              <span class="risk-tag high">Strict Rules</span>
+            </button>
+            <button type="button" class="risk-btn" data-risk="limited">
+              <span>3. Transparency Risk</span>
+              <span class="risk-tag limited">Disclosure</span>
+            </button>
+            <button type="button" class="risk-btn" data-risk="minimal">
+              <span>4. Minimal or No Risk</span>
+              <span class="risk-tag minimal">Unrestricted</span>
+            </button>
+          </div>
+
+          <div class="card">
+            <h3 id="risk-title">Unacceptable Risk (Banned)</h3>
+            <p id="risk-summary" style="margin-bottom: 1rem;">
+              AI systems considered a clear threat to safety, livelihoods, and fundamental rights are banned in the European Union.
+            </p>
+            <ul class="clean-list" id="risk-examples">
+              <li>Social scoring systems classifying people by behavior or socioeconomic status</li>
+              <li>Harmful AI-based manipulation or exploitation of vulnerable groups</li>
+              <li>Untargeted scraping of the internet or CCTV to build facial recognition databases</li>
+              <li>Emotion recognition in workplaces and educational institutions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Are Current Regulations Sufficient?</h2>
+          <p>A balanced research conclusion requires looking at both progress made and gaps that remain.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="color: var(--success);">Where Current Laws Succeed</h3>
+            <ul class="clean-list">
+              <li><strong>Clear Red Lines:</strong> Laws like the EU AI Act explicitly ban harmful practices such as social scoring and manipulative AI.</li>
+              <li><strong>Transparency for Generative AI:</strong> Rules require labeling deepfakes and disclosing AI-generated content so citizens are not misled.</li>
+              <li><strong>Shared Global Values:</strong> UNESCO and OECD frameworks give nations a common starting point for human rights and safety.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="color: var(--warning);">Why Gaps Still Remain</h3>
+            <ul class="clean-list">
+              <li><strong>Technology Moves Faster Than Law:</strong> New AI capabilities emerge in months, while legislation takes years to write and enforce.</li>
+              <li><strong>Uneven Global Rules:</strong> Different countries have different standards—or none at all—making cross-border enforcement difficult.</li>
+              <li><strong>Enforcement Challenges:</strong> Auditing complex, closed models for bias, copyright compliance, and environmental impact remains technically hard.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive: Test Your Knowledge</h2>
+          <p>Review what you learned across all 6 pages with this quick 5-question quiz.</p>
+        </div>
+        <div class="quiz-box" id="ai-quiz"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="references-box">
+          <h3>References</h3>
+          <ol>
+            <li>European Parliament. <a href="https://www.europarl.europa.eu/topics/en/article/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence" target="_blank" rel="noopener noreferrer">EU AI Act: First regulation on artificial intelligence</a> (2025).</li>
+            <li>European Commission. <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener noreferrer">AI Act | Shaping Europe's digital future</a> (2025).</li>
+            <li>OECD. <a href="https://oecd.ai/en/ai-principles" target="_blank" rel="noopener noreferrer">OECD AI Principles overview</a> (2019).</li>
+            <li>UNESCO. <a href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics" target="_blank" rel="noopener noreferrer">Recommendation on the Ethics of Artificial Intelligence</a> (2021).</li>
+            <li>NIST. <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">AI Risk Management Framework (AI RMF 1.0)</a> (2023).</li>
+          </ol>
+        </div>
+
+        <nav class="page-nav" aria-label="Page navigation">
+          <a href="ethics.html" class="btn btn-outline">&larr; Previous: AI Ethics</a>
+          <a href="index.html" class="btn btn-primary">Back to Home &rarr;</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>High School Research Project &mdash; Artificial Intelligence</span>
+      <span>Built with HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

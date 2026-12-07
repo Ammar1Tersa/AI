@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Development of AI | AI Research Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </span>
+        <span>AI Research Hub</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="development.html" class="active">Development</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="industry-economy.html">Industry &amp; Economy</a></li>
+        <li><a href="ethics.html">Ethics</a></li>
+        <li><a href="laws-regulations.html">Laws &amp; Regulations</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge">Chapter 2 &bull; History &amp; Technology</span>
+        <h1>The <span>Development of AI</span></h1>
+        <p class="lead">
+          From early theoretical papers in the 1950s to modern deep neural networks, Artificial Intelligence has evolved through decades of breakthroughs, setbacks, and rapid scaling.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive AI History Timeline</h2>
+          <p>Select a milestone year below to inspect how Artificial Intelligence developed over time.</p>
+        </div>
+        <div class="timeline-controls">
+          <button type="button" class="timeline-btn active" data-year="1950">1950</button>
+          <button type="button" class="timeline-btn" data-year="1956">1956</button>
+          <button type="button" class="timeline-btn" data-year="1967">1967–1990s</button>
+          <button type="button" class="timeline-btn" data-year="2012">2012–2017</button>
+          <button type="button" class="timeline-btn" data-year="2022">2022–Present</button>
+        </div>
+        <div class="timeline-display">
+          <div class="timeline-year" id="timeline-year">1950 — Foundations</div>
+          <h3 id="timeline-title">Alan Turing &amp; The Imitation Game</h3>
+          <p id="timeline-body" style="color: var(--text-secondary);">
+            British mathematician Alan Turing published "Computing Machinery and Intelligence" in the journal Mind. He proposed the Turing Test to evaluate whether a machine can exhibit intelligent behavior indistinguishable from a human.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Core AI Technologies</h2>
+          <p>Modern AI is not a single invention—it is a collection of interconnected methods.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Machine Learning (ML)</h3>
+            <p>Instead of following hand-written rules for every situation, ML systems learn patterns directly from examples and improve their accuracy as they process more data.</p>
+          </div>
+          <div class="card">
+            <h3>Artificial Neural Networks (ANN)</h3>
+            <p>Inspired by biological neurons in the human brain, neural networks pass signals through interconnected layers of mathematical nodes to recognize complex relationships.</p>
+          </div>
+          <div class="card">
+            <h3>Natural Language Processing &amp; LLMs</h3>
+            <p>NLP allows computers to read, summarize, translate, and generate human language. Large Language Models (LLMs) use transformer architectures trained on vast text datasets.</p>
+          </div>
+          <div class="card">
+            <h3>Computer Vision</h3>
+            <p>Computer vision enables machines to interpret images and video—powering medical scan analysis, factory quality inspection, and obstacle detection in vehicles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Capabilities vs. Limitations</h2>
+          <p>Understanding what AI does well—and where it still fails—is essential for using it responsibly.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="color: var(--success);">Key Capabilities</h3>
+            <ul class="clean-list">
+              <li><strong>Rapid Benchmark Gains:</strong> According to Stanford HAI's 2025 AI Index, AI scores on demanding benchmarks like MMMU, GPQA, and SWE-bench jumped sharply in just one year.</li>
+              <li><strong>Falling Usage Costs:</strong> The cost to run a model performing at GPT-3.5 level dropped over 280-fold between November 2022 and October 2024.</li>
+              <li><strong>Pattern Recognition at Scale:</strong> AI can analyze millions of medical images, financial transactions, or lines of code far faster than humans.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="color: var(--warning);">Key Limitations</h3>
+            <ul class="clean-list">
+              <li><strong>Reasoning &amp; Logic Gaps:</strong> Stanford HAI notes that AI systems still struggle with complex planning benchmarks (such as PlanBench) and can fail logic tasks even when clear solutions exist.</li>
+              <li><strong>Hallucinations:</strong> Generative models predict likely words rather than verifying truth, which can produce confident-sounding but false information.</li>
+              <li><strong>High Energy &amp; Carbon Cost:</strong> Training massive models consumes huge amounts of electricity; Stanford HAI reports training emissions rose from 588 tons of CO<sub>2</sub> for GPT-3 (2020) to 8,930 tons for Llama 3.1 405B (2024).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="references-box">
+          <h3>References</h3>
+          <ol>
+            <li>Turing, A. M. (1950). <a href="https://courses.cs.umbc.edu/471/papers/turing.pdf" target="_blank" rel="noopener noreferrer">Computing Machinery and Intelligence</a>. <em>Mind</em>, 49, 433–460.</li>
+            <li>IBM Think. <a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener noreferrer">What Is Artificial Intelligence (AI)?</a> (2024).</li>
+            <li>Stanford HAI. <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report" target="_blank" rel="noopener noreferrer">The 2025 AI Index Report</a> &amp; <a href="https://hai-production.s3.amazonaws.com/files/hai_ai_index_report_2025.pdf" target="_blank" rel="noopener noreferrer">Full PDF Report</a> (2025).</li>
+          </ol>
+        </div>
+
+        <nav class="page-nav" aria-label="Page navigation">
+          <a href="index.html" class="btn btn-outline">&larr; Previous: Home</a>
+          <a href="applications.html" class="btn btn-primary">Next: AI Applications &rarr;</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>High School Research Project &mdash; Artificial Intelligence</span>
+      <span>Built with HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

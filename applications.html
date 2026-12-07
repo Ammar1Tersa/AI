@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Applications | AI Research Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+        </span>
+        <span>AI Research Hub</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="development.html">Development</a></li>
+        <li><a href="applications.html" class="active">Applications</a></li>
+        <li><a href="industry-economy.html">Industry &amp; Economy</a></li>
+        <li><a href="ethics.html">Ethics</a></li>
+        <li><a href="laws-regulations.html">Laws &amp; Regulations</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Chapter 3 &bull; Real-World Impact</span>
+          <h1><span>AI Applications</span> in Daily Life</h1>
+          <p class="lead">
+            Artificial Intelligence has moved from research laboratories into hospitals, classrooms, and city streets—helping doctors detect diseases earlier, supporting personalized learning, and guiding autonomous vehicles.
+          </p>
+        </div>
+        <div class="hero-visual">
+          <img src="images/ai-applications.jpg" alt="Futuristic AI medical diagnostics and robotics interface">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Interactive Sector Explorer</h2>
+          <p>Switch between sectors below to examine how AI is applied and what benefits and cautions exist in each field.</p>
+        </div>
+        <div data-tab-group="sectors">
+          <div class="tab-bar">
+            <button type="button" class="tab-btn active" data-target="sec-health">Healthcare</button>
+            <button type="button" class="tab-btn" data-target="sec-edu">Education</button>
+            <button type="button" class="tab-btn" data-target="sec-trans">Transportation</button>
+          </div>
+
+          <div class="tab-panel active" id="sec-health">
+            <h3>Healthcare: Earlier Diagnosis &amp; Precision Care</h3>
+            <p style="margin-bottom: 1rem;">
+              AI algorithms analyze X-rays, MRI scans, and pathology slides to help doctors spot tumors, eye diseases, or heart risks earlier. AI is also accelerating drug discovery by predicting how molecules interact.
+            </p>
+            <div class="callout">
+              <strong>Verified Data Point:</strong> According to Stanford HAI's 2025 AI Index, the U.S. Food and Drug Administration (FDA) approved <strong>223 AI-enabled medical devices in 2023</strong>, up from just <strong>6 in 2015</strong>.
+            </div>
+          </div>
+
+          <div class="tab-panel" id="sec-edu">
+            <h3>Education: Personalized Support &amp; Human-Centered Learning</h3>
+            <p style="margin-bottom: 1rem;">
+              In schools and universities, AI powers adaptive practice platforms, instant language translation, and research assistance. Students can receive tailored explanations at their own pace while teachers save time on routine administrative tasks.
+            </p>
+            <div class="callout">
+              <strong>UNESCO Guidance:</strong> In its <em>Guidance for generative AI in education and research</em> (2023), UNESCO stresses that AI in classrooms should follow a human-centered, age-appropriate approach that protects student agency and supports—rather than replaces—teachers.
+            </div>
+          </div>
+
+          <div class="tab-panel" id="sec-trans">
+            <h3>Transportation: Autonomous Vehicles &amp; Smart Traffic</h3>
+            <p style="margin-bottom: 1rem;">
+              Self-driving vehicles combine cameras, radar, lidar, and deep learning to perceive pedestrians, traffic lights, and road lanes in real time. AI also optimizes public transit schedules, delivery routes, and traffic signal timing to reduce congestion.
+            </p>
+            <div class="callout">
+              <strong>Real-World Deployment:</strong> As noted in the 2025 AI Index, autonomous ride-hailing services such as Waymo have moved beyond experimental testing into commercial passenger operations in major cities.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Comparing Benefits and Key Considerations</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sector</th>
+                <th>Primary AI Use Cases</th>
+                <th>Main Benefit</th>
+                <th>Key Safeguard Needed</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Healthcare</strong></td>
+                <td>Medical imaging, diagnostics, drug discovery</td>
+                <td>Faster, earlier detection and personalized treatment</td>
+                <td>Clinical testing, FDA/regulator approval, doctor oversight</td>
+              </tr>
+              <tr>
+                <td><strong>Education</strong></td>
+                <td>Adaptive tutoring, translation, study aids</td>
+                <td>Personalized pacing and accessibility for diverse learners</td>
+                <td>Academic integrity, data privacy, age-appropriate limits</td>
+              </tr>
+              <tr>
+                <td><strong>Transportation</strong></td>
+                <td>Autonomous driving, route &amp; traffic optimization</td>
+                <td>Fewer human-error accidents and lower fuel waste</td>
+                <td>Strict safety validation and clear liability rules</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="references-box">
+          <h3>References</h3>
+          <ol>
+            <li>Stanford HAI. <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report" target="_blank" rel="noopener noreferrer">The 2025 AI Index Report</a> (2025).</li>
+            <li>UNESCO. <a href="https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research" target="_blank" rel="noopener noreferrer">Guidance for generative AI in education and research</a> (2023).</li>
+            <li>European Parliament. <a href="https://www.europarl.europa.eu/topics/en/article/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence" target="_blank" rel="noopener noreferrer">EU AI Act: First regulation on artificial intelligence</a> (2025).</li>
+          </ol>
+        </div>
+
+        <nav class="page-nav" aria-label="Page navigation">
+          <a href="development.html" class="btn btn-outline">&larr; Previous: Development of AI</a>
+          <a href="industry-economy.html" class="btn btn-primary">Next: Industry &amp; Economy &rarr;</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>High School Research Project &mdash; Artificial Intelligence</span>
+      <span>Built with HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
